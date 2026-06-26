@@ -1,0 +1,11 @@
+src/
+tests/
+examples/
+docs/
+.github/
+jest.config.ts
+tsup.config.ts
+tsconfig.json
+.eslintrc.json
+.prettierrc
+coverage/
